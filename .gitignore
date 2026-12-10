@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+data/
+results/
+intermediate/
+_build/
+.mplconfig/
+*.pdf
+*.png
+*.docx
